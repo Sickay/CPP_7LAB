@@ -1,0 +1,11 @@
+C:\Users\38066\source\repos\Lab7KPP\Lab7KPP\obj\Debug\Lab7KPP.csproj.AssemblyReference.cache
+C:\Users\38066\source\repos\Lab7KPP\Lab7KPP\obj\Debug\Lab7KPP.Form1.resources
+C:\Users\38066\source\repos\Lab7KPP\Lab7KPP\obj\Debug\Lab7KPP.Properties.Resources.resources
+C:\Users\38066\source\repos\Lab7KPP\Lab7KPP\obj\Debug\Lab7KPP.csproj.GenerateResource.cache
+C:\Users\38066\source\repos\Lab7KPP\Lab7KPP\obj\Debug\Lab7KPP.csproj.CoreCompileInputs.cache
+C:\Users\38066\source\repos\Lab7KPP\Lab7KPP\bin\Debug\Lab7KPP.exe.config
+C:\Users\38066\source\repos\Lab7KPP\Lab7KPP\bin\Debug\Lab7KPP.exe
+C:\Users\38066\source\repos\Lab7KPP\Lab7KPP\bin\Debug\Lab7KPP.pdb
+C:\Users\38066\source\repos\Lab7KPP\Lab7KPP\obj\Debug\Lab7KPP.exe
+C:\Users\38066\source\repos\Lab7KPP\Lab7KPP\obj\Debug\Lab7KPP.pdb
+C:\Users\38066\source\repos\Lab7KPP\Lab7KPP\obj\Debug\Lab7KPP.exe.config
